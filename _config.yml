@@ -1,0 +1,17 @@
+title: "明熙"
+description: "个人网站"
+baseurl: ""
+url: "https://youmaguijiang112.github.io"
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+markdown: kramdown
+permalink: /blog/:categories/:year/:month/:day/:title/
+
+exclude:
+  - Dockerfile
+  - docker-compose.yml
+  - Gemfile.lock
+  - vendor/

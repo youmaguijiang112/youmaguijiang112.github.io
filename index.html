@@ -1,0 +1,215 @@
+---
+layout: none
+---
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ site.title }} | 个人主页</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">~/mingxi $</a>
+      <div class="nav-links">
+        <a href="#about">// 关于我</a>
+        <a href="#projects">// 项目</a>
+        <a href="#skills">// 技能栈</a>
+        <a href="#blog">// 博客</a>
+        <a href="#contact">// 联系</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 英雄区 -->
+  <section class="hero">
+    <div class="stars"></div>
+    <div class="hero-content">
+      <p class="hero-greeting">👋 你好，我是</p>
+      <h1 class="hero-name">{{ site.title }}</h1>
+      <p class="hero-desc">探索宇宙的开发者 · 热爱技术与创造</p>
+      <div class="hero-terminal">
+        <span class="prompt">~/portfolio $</span>
+        <span class="cursor">|</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我 -->
+  <section id="about" class="section">
+    <h2 class="section-title">// 关于我</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>你好！我是明熙，一名热爱技术的开发者。</p>
+        <p>我专注于编程、算法和人工智能领域，享受用代码创造价值的乐趣。</p>
+        <p>这个网站展示了我的项目、博客和技术栈，欢迎探索！</p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card">
+          <span class="stat-number">3+</span>
+          <span class="stat-label">项目</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">∞</span>
+          <span class="stat-label">好奇心</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">AI</span>
+          <span class="stat-label">研究方向</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">24/7</span>
+          <span class="stat-label">创造中</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 项目作品 -->
+  <section id="projects" class="section">
+    <h2 class="section-title">// 项目作品</h2>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-icon">🐳</div>
+        <h3>Docker 私有仓库</h3>
+        <p>基于 Docker Registry v2 搭建的私有镜像仓库，支持镜像的推送与拉取。</p>
+        <div class="project-tags">
+          <span class="tag">Docker</span>
+          <span class="tag">Registry</span>
+          <span class="tag">DevOps</span>
+        </div>
+        <a href="#" class="project-link">查看项目 →</a>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">🖥️</div>
+        <h3>PySide6 桌面应用</h3>
+        <p>使用 PySide6 框架开发的跨平台桌面应用程序，支持图形化界面交互。</p>
+        <div class="project-tags">
+          <span class="tag">Python</span>
+          <span class="tag">PySide6</span>
+          <span class="tag">GUI</span>
+        </div>
+        <a href="#" class="project-link">查看项目 →</a>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">🌐</div>
+        <h3>Jekyll 个人博客</h3>
+        <p>基于 Jekyll + GitHub Pages 搭建的个人博客网站，支持 Markdown 写作和自动部署。</p>
+        <div class="project-tags">
+          <span class="tag">Jekyll</span>
+          <span class="tag">GitHub Pages</span>
+          <span class="tag">Ruby</span>
+        </div>
+        <a href="#" class="project-link">查看项目 →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 技能栈 -->
+  <section id="skills" class="section">
+    <h2 class="section-title">// 技能栈</h2>
+    <div class="skills-container">
+      <div class="skill-category">
+        <h4>前端</h4>
+        <div class="skill-tags">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h4>后端</h4>
+        <div class="skill-tags">
+          <span>Python</span><span>Java</span><span>Go</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h4>AI / 数据</h4>
+        <div class="skill-tags">
+          <span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h4>DevOps</h4>
+        <div class="skill-tags">
+          <span>Docker</span><span>Git</span><span>GitHub Actions</span><span>Linux</span>
+        </div>
+      </div>
+    </div>
+    <!-- 技能跑马灯 -->
+    <div class="skills-marquee">
+      <div class="marquee-track">
+        <span>Python</span> · <span>Docker</span> · <span>Git</span> · <span>JavaScript</span> ·
+        <span>PyTorch</span> · <span>Linux</span> · <span>HTML/CSS</span> · <span>Jekyll</span> ·
+        <span>PySide6</span> · <span>GitHub Actions</span> · <span>Java</span> · <span>Go</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 博客 -->
+  <section id="blog" class="section">
+    <h2 class="section-title">// 博客</h2>
+    <div class="blog-list">
+      {% for post in site.posts limit:3 %}
+      <article class="blog-card">
+        <time class="blog-date">{{ post.date | date: "%Y-%m-%d" }}</time>
+        <h3><a href="{{ post.url }}">{{ post.title }}</a></h3>
+        <p>{{ post.excerpt | strip_html | truncate: 120 }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <!-- 留言板 -->
+  <section id="guestbook" class="section">
+    <h2 class="section-title">// 留言板</h2>
+    <div class="guestbook-container">
+      <form id="guestbook-form" class="guestbook-form">
+        <input type="text" id="gb-name" placeholder="你的昵称" required>
+        <div class="star-rating">
+          <span class="star" data-rating="1">☆</span>
+          <span class="star" data-rating="2">☆</span>
+          <span class="star" data-rating="3">☆</span>
+          <span class="star" data-rating="4">☆</span>
+          <span class="star" data-rating="5">☆</span>
+        </div>
+        <textarea id="gb-message" placeholder="留下你的足迹..." required></textarea>
+        <button type="submit">发送 →</button>
+      </form>
+      <div id="guestbook-messages" class="guestbook-messages"></div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" class="section">
+    <h2 class="section-title">// 联系</h2>
+    <div class="contact-links">
+      <a href="https://github.com/youmaguijiang112" class="contact-link" target="_blank">
+        <span class="contact-icon">🐙</span> GitHub
+      </a>
+      <a href="mailto:mingxi@example.com" class="contact-link">
+        <span class="contact-icon">📧</span> Email
+      </a>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="footer-status">
+      <span>🟢 系统在线</span>
+      <span>📍 节点: GitHub Pages</span>
+      <span>⚡ 构建: Jekyll</span>
+      <span>🌍 语言: zh-CN</span>
+    </div>
+    <p class="footer-copy">© {{ site.time | date: "%Y" }} {{ site.title }} · Powered by Cosmic Energy ✨</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
